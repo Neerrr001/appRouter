@@ -1,0 +1,1 @@
+A simple NextJS project I built while learning 
